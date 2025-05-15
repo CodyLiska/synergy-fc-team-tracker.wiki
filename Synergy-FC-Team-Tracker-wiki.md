@@ -1,5 +1,3 @@
-# Welcome to the Synergy FC Team Tracker wiki
-
 # 1. Development Notes
  
 ### GENERAL UI
