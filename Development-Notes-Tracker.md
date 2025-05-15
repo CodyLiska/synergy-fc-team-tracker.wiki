@@ -1,4 +1,4 @@
-## TODO:
+### GENERAL UI:
 - [x] Minor UI tweaks
 - [x] Hook up to database
 - [x] Add a player creation form
