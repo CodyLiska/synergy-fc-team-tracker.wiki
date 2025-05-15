@@ -1,4 +1,4 @@
-# 1. Development Notes
+# Development Notes
  
 ### GENERAL UI
 - [x] Minor UI tweaks
