@@ -1,4 +1,4 @@
-# Welcome to the synergy-fc-team-tracker wiki!
+# Welcome to the Synergy FC Team Tracker wiki
 
 # 1. Development Notes
  
