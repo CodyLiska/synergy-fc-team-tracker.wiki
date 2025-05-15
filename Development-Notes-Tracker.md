@@ -1,5 +1,3 @@
-# Welcome to the synergy-fc-team-tracker wiki!
-
 ## TODO:
 - [x] Minor UI tweaks
 - [x] Hook up to database
