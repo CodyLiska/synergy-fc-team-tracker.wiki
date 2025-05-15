@@ -1,12 +1,10 @@
-# Application README
-
-## Team Tracker Vue
+# Team Tracker Vue
 
 A modern, full-stack team management and player tracking application built with **Vue 3**, **Vite**, and a **Node.js/MongoDB** backend. Designed for coaches and team managers to easily track player stats, game outcomes, activities, and more in a clean, user-friendly interface.
 
 ---
 
-### Features
+## Features
 
 - **Coach Dashboard**
   - View team stats (total players, games played, win rate, team rating)
@@ -32,7 +30,7 @@ A modern, full-stack team management and player tracking application built with 
 
 ---
 
-### Tech Stack
+## Tech Stack
 
 - **Frontend:** Vue 3, Vite, Element Plus, Axios
 - **Backend:** Node.js, Express, MongoDB (Mongoose)
@@ -40,14 +38,14 @@ A modern, full-stack team management and player tracking application built with 
 
 ---
 
-### Getting Started
+## Getting Started
 
-#### Prerequisites
+### Prerequisites
 
 - Node.js (v16+ recommended)
 - MongoDB
 
-#### Installation
+### Installation
 
 1. **Clone the repository:**
    ```bash
@@ -84,7 +82,7 @@ A modern, full-stack team management and player tracking application built with 
 
 ---
 
-### Project Structure
+## Project Structure
 
 ```
 team-tracker-vue/
@@ -103,7 +101,7 @@ team-tracker-vue/
 
 ---
 
-### Roadmap & TODO
+## Roadmap & TODO
 
 - [ ] Add parent/guardian info to player model
 - [ ] Improve activity/game integration with external sports apps
@@ -113,19 +111,19 @@ team-tracker-vue/
 
 ---
 
-### Contributing
+## Contributing
 
 Contributions are welcome! Please open an issue or submit a pull request.
 
 ---
 
-### License
+## License
 
 This project is licensed under the Apache-2.0 license.
 
 ---
 
-### Acknowledgements
+## Acknowledgements
 
 - [Vue.js](https://vuejs.org/)
 - [Vite](https://vitejs.dev/)
