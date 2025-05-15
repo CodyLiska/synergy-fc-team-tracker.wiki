@@ -1,6 +1,6 @@
 # Welcome to the synergy-fc-team-tracker wiki!
 
-## 1. Development Notes
+# 1. Development Notes
  
 ### GENERAL UI
 - [x] Minor UI tweaks
